@@ -65,8 +65,21 @@ section{border-bottom:1px solid var(--line);padding:80px 0;position:relative}
 @media(min-width:1024px){.hero-orb{max-width:500px;margin:0}}
 .orbit-scene{position:relative;width:100%;aspect-ratio:1;isolation:isolate}
 .orbit-track{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:1px dashed rgba(150,80,255,.35);border-radius:50%}
-.orb-mark{position:absolute;left:50%;top:50%;width:24%;aspect-ratio:353/424;transform:translate(-50%,-50%);overflow:hidden}
-.orb-mark img{position:absolute;left:-1.134%;top:-0.943%;width:424.6%;max-width:none}
+.orb-mark {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24%;
+  aspect-ratio: 353 / 424;
+  margin: auto;
+  overflow: hidden;
+}
+
+.orb-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Fits full square centered with space top/bottom */
+}
 .orb-mark-glow{position:absolute;left:50%;top:50%;width:36%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,.5) 0%,rgba(168,85,247,0) 70%);filter:blur(18px);pointer-events:none}
 .orbit-ring{position:absolute;inset:0;animation:orbSpin 46s linear infinite}
 .orbit-ring.inner{animation:orbSpin 32s linear infinite}
@@ -911,7 +924,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
           <div class="orbit-track" style="width:83%;height:83%"></div>
           <div class="orbit-track" style="width:54%;height:54%"></div>
           <div class="orb-mark-glow"></div>
-          <div class="orb-mark"><img src="https://raw.githubusercontent.com/onyxoperations/onyx/refs/heads/main/logo.png" alt="Onyx" /></div>
+          <div class="orb-mark"><img src="https://raw.githubusercontent.com/onyxoperations/onyx/refs/heads/main/favicon-96x96.png" alt="Onyx" /></div>
           <div class="orbit-ring" id="ringOuter"></div>
           <div class="orbit-ring inner" id="ringInner"></div>
         </div>
