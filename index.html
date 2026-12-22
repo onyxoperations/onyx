@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Onyx HRMS | One platform. Infinite scale.</title>
-<meta name="description" content="Onyx HRMS is modern HR software for businesses in Pakistan, covering employees, payroll, leave, geo-fenced attendance and recruitment in one system." />
+<title>Onyx HRMS | People, HR operations and workforce productivity</title>
+<meta name="description" content="Onyx HRMS brings employee management, attendance, shifts, leave, performance, payroll, recruitment, HR documents, tasks and team communication into one connected workspace. Start with a free 60-day trial." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Inter+Tight:wght@300..700&display=swap" rel="stylesheet" />
@@ -62,7 +62,7 @@ section{border-bottom:1px solid var(--line);padding:80px 0;position:relative}
 .dotgrid{position:absolute;left:50%;top:0;width:1440px;height:820px;transform:translateX(-50%);background-image:radial-gradient(rgba(246,241,255,.16) 1px,transparent 1px);background-size:26px 26px;opacity:.7;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 20%,transparent 75%)}
 .logo img{height:26px;width:auto;display:block}
 .hero-orb{width:100%;max-width:400px;margin:0 auto}
-@media(min-width:1024px){.hero-orb{max-width:500px;margin:0}}
+@media(min-width:1024px){.hero-orb{max-width:390px;margin:0 auto}}
 .orbit-scene{position:relative;width:100%;aspect-ratio:1;isolation:isolate}
 .orbit-track{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:1px dashed rgba(150,80,255,.35);border-radius:50%}
 .orb-mark {
@@ -90,7 +90,7 @@ section{border-bottom:1px solid var(--line);padding:80px 0;position:relative}
     opacity: 0.85;
   }
   45%, 55% {
-    transform: translate(-50%, -50%) scale(2.85);
+    transform: translate(-50%, -50%) scale(1.25);
     opacity: 1;
   }
 }
@@ -167,6 +167,17 @@ h1 .blue{color:var(--blue2)}
 .step p{margin-top:6px;color:var(--muted);font-size:16px;line-height:1.5}
 .media{padding:8px;border-radius:12px;overflow:hidden}
 .media img{width:100%;border-radius:8px;object-fit:cover}
+
+/* Why Onyx product slideshow */
+.why{grid-template-columns:minmax(0,.88fr) minmax(0,1.32fr);gap:clamp(28px,4vw,64px);align-items:center}
+.why-visual{width:100%;min-width:0;padding:0!important;margin:0;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible}
+.why-slideshow{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;background:transparent}
+.why-slide{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none;object-fit:contain;border:0!important;border-radius:0!important;box-shadow:none!important;opacity:0;transition:opacity .85s ease-in-out;pointer-events:none}
+.why-slide.is-active{opacity:1}
+@media(max-width:1023px){.why{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px}}
+@media(max-width:767px){.why{grid-template-columns:1fr;gap:28px}.why-visual{width:100%}.why-slideshow{aspect-ratio:16/10}}
+@media(prefers-reduced-motion:reduce){.why-slide{transition:none}}
+
 .module{display:grid;grid-template-columns:1fr;gap:32px;align-items:center;margin-bottom:64px}
 @media(min-width:768px){.module{grid-template-columns:1fr 1fr;gap:64px;margin-bottom:96px}.module.alt .module-media{order:2}}
 .module h3{font-size:26px;line-height:1.15;margin-top:20px}
@@ -876,7 +887,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
       <a href="#contact">Contact</a>
     </div>
     <div class="nav-right">
-      <a href="#contact" class="btn btn-ghost nav-cta">Get Started</a>
+      <a href="mailto:hello@onyxhrms.com?subject=Start%20my%2060-day%20Onyx%20trial" class="btn btn-ghost nav-cta">Start 60-day trial</a>
       <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
@@ -910,14 +921,14 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
   <div class="wrap">
     <div class="hero-inner">
       <div class="hero-copy">
-        <span class="pill"><span style="width:8px;height:8px;border-radius:50%;background:#a855f7;box-shadow:0 0 10px rgba(168,85,247,.9)"></span> Live guest workspace <span style="width:1px;height:18px;background:rgba(246,241,255,.25)"></span> <span style="color:rgba(246,241,255,.6)">No signup needed</span></span>
-        <h1><span class="word" style="animation-delay:120ms">One&nbsp;</span><span class="word" style="animation-delay:190ms">platform.&nbsp;</span><span class="word blue" style="animation-delay:260ms">Infinite&nbsp;</span><span class="word blue" style="animation-delay:330ms">scale.</span></h1>
-        <p>Your people, attendance, leave, payroll and hiring, all in one adaptable system built for ambitious teams.</p>
+        <span class="pill"><span style="width:8px;height:8px;border-radius:50%;background:#a855f7;box-shadow:0 0 10px rgba(168,85,247,.9)"></span> 60-day free trial <span style="width:1px;height:18px;background:rgba(246,241,255,.25)"></span> <span style="color:rgba(246,241,255,.6)">Cancel anytime</span></span>
+        <h1><span class="word" style="animation-delay:120ms">People&nbsp;</span><span class="word" style="animation-delay:190ms">operations,&nbsp;</span><span class="word blue" style="animation-delay:260ms">connected.</span></h1>
+        <p>Manage the employee journey from hiring and records to attendance, performance, payroll, documents and everyday team work — all in one connected HRMS. Choose the modules that suit your operations and apply your company branding.</p>
         <div class="hero-actions">
-          <a href="https://onyxhrms.com/#demo" class="btn btn-primary">Experience Onyx
+          <a href="mailto:hello@onyxhrms.com?subject=Start%20my%2060-day%20Onyx%20trial" class="btn btn-primary">Start 60-day free trial
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
           </a>
-          <a href="#pricing" class="btn btn-ghost">See pricing</a>
+          <a href="#pricing" class="btn btn-ghost">See Pricing</a>
         </div>
       </div>
       <div class="hero-carousel">
@@ -944,9 +955,9 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
         </div>
       </div>
       <div class="pillars">
-        <div class="pillar"><strong>One connected workspace</strong><span>People, attendance, leave, pay and hiring</span></div>
-        <div class="pillar"><strong>Built for real operations</strong><span>Flexible shifts, rules and approvals</span></div>
-        <div class="pillar"><strong>Hands-on before you commit</strong><span>Explore with clearly labeled demo data</span></div>
+        <div class="pillar"><strong>One connected workspace</strong><span>HR, documents, tasks and communication</span></div>
+        <div class="pillar"><strong>Built for everyday operations</strong><span>People, shifts, performance and payroll</span></div>
+        <div class="pillar"><strong>Support when you need it</strong><span>24/7 troubleshooting support</span></div>
       </div>
     </div>
   </div>
@@ -956,16 +967,16 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
   <div class="wrap">
     <div class="head reveal">
       <span class="pill">Benefits</span>
-      <h2>Everything HR needs, connected by design</h2>
-      <p>Onyx replaces the spreadsheets, the biometric devices and the disconnected payroll tools with one system where every part feeds the next.</p>
+      <h2>More than HR administration</h2>
+      <p>Onyx brings people management, workforce operations, employee performance, HR documents and team productivity together — so your organisation can manage work across the employee lifecycle.</p>
     </div>
     <div class="grid-3">
-      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>No biometric hardware</h3><p>Every employee's smartphone becomes a geo-fenced check-in terminal. Nothing to buy, wire or maintain on site.</p></div>
-      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><h3>Payroll that calculates itself</h3><p>Attendance, adjustments and approved leave flow into payroll, and salary slips generate in one click.</p></div>
-      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div><h3>One connected data model</h3><p>Records, departments, documents and reporting lines live as one graph. No syncing, no duplicates, no drift.</p></div>
-      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div><h3>Hire to employee in one step</h3><p>Move candidates from opening to offer, then turn a successful hire into a complete employee profile.</p></div>
-      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div><h3>Your data in your drive</h3><p>Onyx runs inside your own Google Drive, so people data stays in your control, not on someone else's server.</p></div>
-      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 3h-6M21 3v6"/></svg></div><h3>Built to carry 500</h3><p>The same foundation runs ten employees or five hundred, so growth never means re-platforming.</p></div>
+      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Flexible attendance</h3><p>Record web-based geo-fenced attendance and connect compatible biometric devices where applicable.</p></div>
+      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><h3>Connected payroll</h3><p>Automate payroll calculations and deductions, then generate employee salary slips in one click.</p></div>
+      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div><h3>Employee lifecycle management</h3><p>Manage employee records and key people processes throughout the employee journey.</p></div>
+      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div><h3>Performance and KPIs</h3><p>Organise performance management and track employee KPIs alongside core HR operations.</p></div>
+      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div><h3>HR files and documents</h3><p>Manage HR files in a secure Drive workspace, customise templates and generate employee documents.</p></div>
+      <div class="card benefit reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 3h-6M21 3v6"/></svg></div><h3>Work happens in one place</h3><p>Assign tasks, communicate through live chats and groups, and give employees a self-service portal.</p></div>
     </div>
   </div>
 </section>
@@ -974,18 +985,23 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
   <div class="wrap">
     <div class="head reveal" style="align-items:flex-start;text-align:left;margin-bottom:56px">
       <span class="pill">Why Onyx</span>
-      <h2 style="max-width:620px">Built for the way teams actually run</h2>
+      <h2 style="max-width:620px">One workspace for the employee journey and the work around it</h2>
     </div>
     <div class="why">
       <div class="steps reveal">
-        <div class="step"><span class="n">01.</span><div><h3>Connected records</h3><p>Employee profiles, departments, documents and reporting lines kept together in one workspace.</p></div></div>
-        <div class="step"><span class="n">02.</span><div><h3>Geo-fenced attendance</h3><p>Check-ins from every employee's phone, timestamped and location-verified in real time.</p></div></div>
-        <div class="step"><span class="n">03.</span><div><h3>Automated payroll</h3><p>Attendance feeds payroll directly, deductions calculate themselves and salary slips generate.</p></div></div>
-        <div class="step"><span class="n">04.</span><div><h3>Role-based access</h3><p>People see only what they need, sensitive records stay restricted and every action stays traceable.</p></div></div>
-        <div class="step"><span class="n">05.</span><div><h3>Clear reporting</h3><p>Daily, weekly, monthly and annual people, attendance and payroll reports in one place.</p></div></div>
+        <div class="step"><span class="n">01.</span><div><h3>Employee records and lifecycle</h3><p>Keep employee information organised and manage people processes across the employee lifecycle.</p></div></div>
+        <div class="step"><span class="n">02.</span><div><h3>Attendance and shifts</h3><p>Manage geo-fenced web attendance, assign shifts and connect biometric devices where applicable.</p></div></div>
+        <div class="step"><span class="n">03.</span><div><h3>Payroll and employee documents</h3><p>Automate payroll and deductions, generate salary slips and create employee files from customised templates.</p></div></div>
+        <div class="step"><span class="n">04.</span><div><h3>Controlled access and self-service</h3><p>Role-based authentication helps control access while employees use their self-service portal.</p></div></div>
+        <div class="step"><span class="n">05.</span><div><h3>Performance and productivity</h3><p>Track KPIs, manage assigned tasks within daily execution quotas and keep teams connected through messenger.</p></div></div>
       </div>
-      <div class="card media reveal">
-        <img src="https://framerusercontent.com/images/NxAMxpNU6rYuZy6QGRFvJ56JZBM.png?width=1380&height=1040" alt="Onyx HRMS workspace preview" loading="lazy" />
+      <div class="why-visual reveal" aria-label="Onyx HRMS product screens">
+        <div class="why-slideshow">
+          <img class="why-slide is-active" src="https://raw.githubusercontent.com/onyxoperations/onyx/refs/heads/main/web_dashboard.webp" alt="Onyx HRMS dashboard" loading="eager" />
+          <img class="why-slide" src="https://raw.githubusercontent.com/onyxoperations/onyx/refs/heads/main/web_employees.webp" alt="Onyx HRMS employee management" loading="lazy" />
+          <img class="why-slide" src="https://raw.githubusercontent.com/onyxoperations/onyx/refs/heads/main/web_attendance.webp" alt="Onyx HRMS attendance management" loading="lazy" />
+          <img class="why-slide" src="https://raw.githubusercontent.com/onyxoperations/onyx/refs/heads/main/web_payroll.webp" alt="Onyx HRMS payroll management" loading="lazy" />
+        </div>
       </div>
     </div>
   </div>
@@ -995,16 +1011,16 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
   <div class="wrap">
     <div class="head reveal">
       <span class="pill">Product</span>
-      <h2>Everything from check-in to salary slip</h2>
-      <p>People, attendance, leave, pay and hiring built on a single data model, so nothing has to be synced, exported or reconciled.</p>
+      <h2>Manage people. Enable work. Keep everything connected.</h2>
+      <p>From employee records and workforce management to performance, payroll, recruitment, documents and collaboration, Onyx supports the work that keeps an organisation moving.</p>
     </div>
     <div class="module reveal">
       <div class="card media module-media"><img src="https://framerusercontent.com/images/jdXpFJD1V6IPIjmDDAAUQVgnZwI.png?width=840&height=800" alt="Geo-fenced attendance illustration" loading="lazy" /></div>
       <div>
         <span class="pill">Attendance</span>
-        <h3>Geo-fenced biometric attendance</h3>
-        <p>No biometric hardware required. Onyx turns every employee's smartphone into a digital check-in terminal, with location and time captured the moment they check in. Shift assignments, lateness and absences stay visible to the people who need them.</p>
-        <div class="tags"><span class="tag">No hardware required</span><span class="tag">Geo-fenced check-ins</span></div>
+        <h3>Geo-fenced web attendance and biometric integration</h3>
+        <p>Employees can record attendance through geo-fenced web check-ins. Where applicable, compatible biometric devices can also be integrated with attendance records. Assign shifts and manage attendance information in the same workspace.</p>
+        <div class="tags"><span class="tag">Geo-fenced web check-ins</span><span class="tag">Biometric integration where applicable</span></div>
       </div>
     </div>
     <div class="module alt reveal">
@@ -1020,8 +1036,8 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
       <div class="card media module-media"><img src="https://framerusercontent.com/images/Q1G2pvuIByoSwDWyZaRkTs6WEqY.png?width=840&height=800" alt="Employee management illustration" loading="lazy" /></div>
       <div>
         <span class="pill">People</span>
-        <h3>Employee management &amp; leave</h3>
-        <p>Keep profiles, roles, departments, documents and reporting lines together in one clear workspace, then handle leave requests, approvals and balances without losing sight of team availability.</p>
+        <h3>Employee management, lifecycle &amp; leave</h3>
+        <p>Maintain employee records, manage lifecycle processes, assign shifts, process leave requests and approvals, and give employees access to their self-service portal.</p>
         <div class="tags"><span class="tag">Leave balances &amp; approvals</span><span class="tag">Records in one place</span></div>
       </div>
     </div>
@@ -1047,7 +1063,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
     <div class="grid-3">
       <div class="proc reveal"><span class="lbl">Step 1</span><h3>Choose your workspace</h3><p>Pick the workspace size that fits your team, from Core at 100 employees up to Enterprise at 500.</p></div>
       <div class="proc reveal"><span class="lbl">Step 2</span><h3>Set up your Onyx</h3><p>Your workspace is provisioned inside your own drive, with role-based access configured from day one.</p></div>
-      <div class="proc reveal"><span class="lbl">Step 3</span><h3>Import your people</h3><p>Bring employee records, departments and reporting lines into one connected structure, with documents attached.</p></div>
+      <div class="proc reveal"><span class="lbl">Step 3</span><h3>Import your people</h3><p>Bring employee records, departments and reporting lines into one connected structure, with a free on-site data migration session.</p></div>
       <div class="proc reveal"><span class="lbl">Step 4</span><h3>Configure operations</h3><p>Set shifts, leave policies, payroll rules and document templates around how your team actually works.</p></div>
       <div class="proc reveal"><span class="lbl">Step 5</span><h3>Go live</h3><p>Employees check in from their phones, request leave and open salary slips from the self-service portal.</p></div>
       <div class="proc reveal"><span class="lbl">Step 6</span><h3>Run and scale</h3><p>Payroll, reports and performance run on live data, with 24/7 troubleshooting support on every plan.</p></div>
@@ -1059,20 +1075,20 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
   <div class="wrap" style="max-width:1100px">
     <div class="head reveal">
       <span class="pill">Why Choose Us</span>
-      <h2>Onyx replaces the bundle</h2>
-      <p>Most HR stacks are a set of tools that never quite talk to each other. Onyx was architected as one system, so nothing has to be reconciled.</p>
+      <h2>Bring HR and everyday work into one workspace</h2>
+      <p>Onyx brings core HR processes and team productivity tools together, helping reduce the need to switch between disconnected systems.</p>
     </div>
     <div class="compare">
       <div class="panel good reveal">
         <h3>Onyx HRMS</h3>
         <p>One workspace where every module feeds the next: attendance into payroll, hiring into employee records, documents generated from live data.</p>
         <ul>
-          <li><span class="mark yes">✓</span> One connected system for records, attendance, leave, payroll and hiring</li>
-          <li><span class="mark yes">✓</span> Geo-fenced attendance with no biometric hardware to buy</li>
+          <li><span class="mark yes">✓</span> Connected employee records, attendance, leave, payroll and recruitment</li>
+          <li><span class="mark yes">✓</span> Geo-fenced web attendance, with biometric device integration where applicable</li>
           <li><span class="mark yes">✓</span> Payroll calculated from attendance, with one-click salary slips</li>
-          <li><span class="mark yes">✓</span> People data kept inside your own Google Drive</li>
-          <li><span class="mark yes">✓</span> Role-based access across every record and every action</li>
-          <li><span class="mark yes">✓</span> 24/7 troubleshooting support included on every plan</li>
+          <li><span class="mark yes">✓</span> HR file management and employee document generation in a Drive workspace</li>
+          <li><span class="mark yes">✓</span> Role-based authentication and controlled access to employee information</li>
+          <li><span class="mark yes">✓</span> 24/7 troubleshooting support</li>
         </ul>
       </div>
       <div class="panel bad reveal">
@@ -1080,7 +1096,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
         <p>Spreadsheets, biometric devices and separate payroll software each hold their own version of the same employee, and someone has to reconcile them every month.</p>
         <ul>
           <li><span class="mark no">✕</span> Employee data copied between spreadsheets and separate tools</li>
-          <li><span class="mark no">✕</span> Biometric devices to buy, wire and maintain on site</li>
+          <li><span class="mark no">✕</span> Attendance records split across disconnected tools</li>
           <li><span class="mark no">✕</span> Payroll rebuilt by hand from attendance sheets every month</li>
           <li><span class="mark no">✕</span> Personnel files scattered across inboxes and shared drives</li>
           <li><span class="mark no">✕</span> Everyone holding the same access to sensitive records</li>
@@ -1096,7 +1112,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
     <div class="head reveal">
       <span class="pill">Solutions</span>
       <h2>Built for the way your teams work</h2>
-      <p>From corporate offices to round-the-clock operations, see how Onyx connects the people, attendance, leave, payroll and hiring behind your business.</p>
+      <p>For organisations managing people, performance, attendance, payroll, documentation and daily team operations.</p>
     </div>
     <div class="compare">
       <div class="card sol reveal">
@@ -1117,51 +1133,13 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
   <div class="wrap">
     <div class="head reveal">
       <span class="pill">The Platform</span>
-      <h2>Seventeen modules. One workspace.</h2>
-      <p>Each module is a system of its own. Together they run the employee lifecycle without a single integration to maintain.</p>
+      <h2>20 capabilities. One connected workspace.</h2>
+      <p>Onyx combines HR administration, workforce management, performance, documents and team productivity in one platform.</p>
     </div>
   </div>
   <div class="reveal" style="display:flex;flex-direction:column;gap:20px">
-    <div class="marquee-wrap">
-      <div class="marquee">
-        <div class="card mcard"><div class="top"><strong>Employee Management</strong><span class="badge">People</span></div><p>Profiles, employment details and documents kept together for every employee.</p></div>
-        <div class="card mcard"><div class="top"><strong>Geo-fenced Attendance</strong><span class="badge">Attendance</span></div><p>Smartphone check-ins with location and time captured in real time.</p></div>
-        <div class="card mcard"><div class="top"><strong>Payroll Automation</strong><span class="badge">Payroll</span></div><p>Attendance feeds pay calculations, deductions and net pay automatically.</p></div>
-        <div class="card mcard"><div class="top"><strong>Salary Slips</strong><span class="badge">Payroll</span></div><p>Clear slips with earnings, deductions and net pay, generated in one click.</p></div>
-        <div class="card mcard"><div class="top"><strong>Leave Management</strong><span class="badge">Time off</span></div><p>Requests, approvals, balances and calendars without losing team availability.</p></div>
-        <div class="card mcard"><div class="top"><strong>Shift Management</strong><span class="badge">Scheduling</span></div><p>Plan shifts and rosters so every team knows its working schedule.</p></div>
-        <div class="card mcard"><div class="top"><strong>Recruitment</strong><span class="badge">Hiring</span></div><p>Candidates, stages and hiring conversations organized in one pipeline.</p></div>
-        <div class="card mcard"><div class="top"><strong>Employee Portal</strong><span class="badge">Self-service</span></div><p>A dedicated place for records, leave requests and salary information.</p></div>
-        <div class="card mcard"><div class="top"><strong>Employee Management</strong><span class="badge">People</span></div><p>Profiles, employment details and documents kept together for every employee.</p></div>
-        <div class="card mcard"><div class="top"><strong>Geo-fenced Attendance</strong><span class="badge">Attendance</span></div><p>Smartphone check-ins with location and time captured in real time.</p></div>
-        <div class="card mcard"><div class="top"><strong>Payroll Automation</strong><span class="badge">Payroll</span></div><p>Attendance feeds pay calculations, deductions and net pay automatically.</p></div>
-        <div class="card mcard"><div class="top"><strong>Salary Slips</strong><span class="badge">Payroll</span></div><p>Clear slips with earnings, deductions and net pay, generated in one click.</p></div>
-        <div class="card mcard"><div class="top"><strong>Leave Management</strong><span class="badge">Time off</span></div><p>Requests, approvals, balances and calendars without losing team availability.</p></div>
-        <div class="card mcard"><div class="top"><strong>Shift Management</strong><span class="badge">Scheduling</span></div><p>Plan shifts and rosters so every team knows its working schedule.</p></div>
-        <div class="card mcard"><div class="top"><strong>Recruitment</strong><span class="badge">Hiring</span></div><p>Candidates, stages and hiring conversations organized in one pipeline.</p></div>
-        <div class="card mcard"><div class="top"><strong>Employee Portal</strong><span class="badge">Self-service</span></div><p>A dedicated place for records, leave requests and salary information.</p></div>
-      </div>
-    </div>
-    <div class="marquee-wrap">
-      <div class="marquee rev">
-        <div class="card mcard"><div class="top"><strong>Reports</strong><span class="badge">Insights</span></div><p>Daily, weekly, monthly and annual people and payroll reporting.</p></div>
-        <div class="card mcard"><div class="top"><strong>File Management</strong><span class="badge">Documents</span></div><p>Employee files and HR documents organized and easy to find.</p></div>
-        <div class="card mcard"><div class="top"><strong>Document Generation</strong><span class="badge">Documents</span></div><p>HR letters generated consistently from live employee data.</p></div>
-        <div class="card mcard"><div class="top"><strong>Template Editor</strong><span class="badge">Documents</span></div><p>Control over the letters and formats your workspace produces.</p></div>
-        <div class="card mcard"><div class="top"><strong>Task Management</strong><span class="badge">Work</span></div><p>Assign responsibilities and follow progress across the team.</p></div>
-        <div class="card mcard"><div class="top"><strong>Messenger</strong><span class="badge">Work</span></div><p>Live chat and groups inside the workspace your team already uses.</p></div>
-        <div class="card mcard"><div class="top"><strong>Role-based Access</strong><span class="badge">Security</span></div><p>People see only what they need, with every action traceable.</p></div>
-        <div class="card mcard"><div class="top"><strong>Biometric Devices</strong><span class="badge">Attendance</span></div><p>Connect existing biometric devices to your attendance records.</p></div>
-        <div class="card mcard"><div class="top"><strong>Reports</strong><span class="badge">Insights</span></div><p>Daily, weekly, monthly and annual people and payroll reporting.</p></div>
-        <div class="card mcard"><div class="top"><strong>File Management</strong><span class="badge">Documents</span></div><p>Employee files and HR documents organized and easy to find.</p></div>
-        <div class="card mcard"><div class="top"><strong>Document Generation</strong><span class="badge">Documents</span></div><p>HR letters generated consistently from live employee data.</p></div>
-        <div class="card mcard"><div class="top"><strong>Template Editor</strong><span class="badge">Documents</span></div><p>Control over the letters and formats your workspace produces.</p></div>
-        <div class="card mcard"><div class="top"><strong>Task Management</strong><span class="badge">Work</span></div><p>Assign responsibilities and follow progress across the team.</p></div>
-        <div class="card mcard"><div class="top"><strong>Messenger</strong><span class="badge">Work</span></div><p>Live chat and groups inside the workspace your team already uses.</p></div>
-        <div class="card mcard"><div class="top"><strong>Role-based Access</strong><span class="badge">Security</span></div><p>People see only what they need, with every action traceable.</p></div>
-        <div class="card mcard"><div class="top"><strong>Biometric Devices</strong><span class="badge">Attendance</span></div><p>Connect existing biometric devices to your attendance records.</p></div>
-      </div>
-    </div>
+    <div class="marquee-wrap"><div class="marquee "><div class="card mcard"><div class="top"><strong>Employee Management & Records</strong><span class="badge">People</span></div><p>Maintain employee profiles, employment details and HR records.</p></div><div class="card mcard"><div class="top"><strong>Geo-fenced Web Attendance</strong><span class="badge">Attendance</span></div><p>Record attendance through web check-ins tied to approved locations.</p></div><div class="card mcard"><div class="top"><strong>Shift Assignment & Management</strong><span class="badge">Scheduling</span></div><p>Assign shifts and organise working schedules across teams.</p></div><div class="card mcard"><div class="top"><strong>Leave Management</strong><span class="badge">Time off</span></div><p>Handle leave requests, approvals and employee leave balances.</p></div><div class="card mcard"><div class="top"><strong>Performance & KPIs</strong><span class="badge">Performance</span></div><p>Manage employee performance and track key performance indicators.</p></div><div class="card mcard"><div class="top"><strong>Employee Lifecycle</strong><span class="badge">People</span></div><p>Support employee processes across the employment journey.</p></div><div class="card mcard"><div class="top"><strong>Payroll Automation</strong><span class="badge">Payroll</span></div><p>Automate payroll workflows, calculations and applicable deductions.</p></div><div class="card mcard"><div class="top"><strong>One-click Salary Slips</strong><span class="badge">Payroll</span></div><p>Generate salary slips for employees with a single action.</p></div><div class="card mcard"><div class="top"><strong>Recruitment Pipeline</strong><span class="badge">Hiring</span></div><p>Organise candidates and manage recruitment stages.</p></div><div class="card mcard"><div class="top"><strong>Employee Self-service Portal</strong><span class="badge">Self-service</span></div><p>Give employees a portal for their HR interactions and information.</p></div><div class="card mcard"><div class="top"><strong>Employee Management & Records</strong><span class="badge">People</span></div><p>Maintain employee profiles, employment details and HR records.</p></div><div class="card mcard"><div class="top"><strong>Geo-fenced Web Attendance</strong><span class="badge">Attendance</span></div><p>Record attendance through web check-ins tied to approved locations.</p></div><div class="card mcard"><div class="top"><strong>Shift Assignment & Management</strong><span class="badge">Scheduling</span></div><p>Assign shifts and organise working schedules across teams.</p></div><div class="card mcard"><div class="top"><strong>Leave Management</strong><span class="badge">Time off</span></div><p>Handle leave requests, approvals and employee leave balances.</p></div><div class="card mcard"><div class="top"><strong>Performance & KPIs</strong><span class="badge">Performance</span></div><p>Manage employee performance and track key performance indicators.</p></div><div class="card mcard"><div class="top"><strong>Employee Lifecycle</strong><span class="badge">People</span></div><p>Support employee processes across the employment journey.</p></div><div class="card mcard"><div class="top"><strong>Payroll Automation</strong><span class="badge">Payroll</span></div><p>Automate payroll workflows, calculations and applicable deductions.</p></div><div class="card mcard"><div class="top"><strong>One-click Salary Slips</strong><span class="badge">Payroll</span></div><p>Generate salary slips for employees with a single action.</p></div><div class="card mcard"><div class="top"><strong>Recruitment Pipeline</strong><span class="badge">Hiring</span></div><p>Organise candidates and manage recruitment stages.</p></div><div class="card mcard"><div class="top"><strong>Employee Self-service Portal</strong><span class="badge">Self-service</span></div><p>Give employees a portal for their HR interactions and information.</p></div></div></div>
+    <div class="marquee-wrap"><div class="marquee rev"><div class="card mcard"><div class="top"><strong>Secure HR Drive Management</strong><span class="badge">Documents</span></div><p>Organise and manage employee files in the HR Drive workspace.</p></div><div class="card mcard"><div class="top"><strong>One-click Employee File Generation</strong><span class="badge">Documents</span></div><p>Generate employee documents using available HR information.</p></div><div class="card mcard"><div class="top"><strong>Template Customisation & Editor</strong><span class="badge">Documents</span></div><p>Customise document templates and edit the formats used by HR.</p></div><div class="card mcard"><div class="top"><strong>Reports & Reporting Periods</strong><span class="badge">Insights</span></div><p>Access daily, weekly, monthly and annual reports.</p></div><div class="card mcard"><div class="top"><strong>Task Assignment & Management</strong><span class="badge">Work</span></div><p>Assign tasks and manage responsibilities across the team.</p></div><div class="card mcard"><div class="top"><strong>Team Messenger</strong><span class="badge">Communication</span></div><p>Use live chat and group conversations for team communication.</p></div><div class="card mcard"><div class="top"><strong>Biometric Device Integration</strong><span class="badge">Attendance</span></div><p>Connect compatible biometric devices where applicable.</p></div><div class="card mcard"><div class="top"><strong>Role-based Authentication</strong><span class="badge">Security</span></div><p>Control application access according to assigned roles.</p></div><div class="card mcard"><div class="top"><strong>Daily Task Execution Quota</strong><span class="badge">Work</span></div><p>Manage task execution within the workspace’s daily quota.</p></div><div class="card mcard"><div class="top"><strong>24/7 Troubleshooting Support</strong><span class="badge">Support</span></div><p>Get troubleshooting support around the clock.</p></div><div class="card mcard"><div class="top"><strong>Secure HR Drive Management</strong><span class="badge">Documents</span></div><p>Organise and manage employee files in the HR Drive workspace.</p></div><div class="card mcard"><div class="top"><strong>One-click Employee File Generation</strong><span class="badge">Documents</span></div><p>Generate employee documents using available HR information.</p></div><div class="card mcard"><div class="top"><strong>Template Customisation & Editor</strong><span class="badge">Documents</span></div><p>Customise document templates and edit the formats used by HR.</p></div><div class="card mcard"><div class="top"><strong>Reports & Reporting Periods</strong><span class="badge">Insights</span></div><p>Access daily, weekly, monthly and annual reports.</p></div><div class="card mcard"><div class="top"><strong>Task Assignment & Management</strong><span class="badge">Work</span></div><p>Assign tasks and manage responsibilities across the team.</p></div><div class="card mcard"><div class="top"><strong>Team Messenger</strong><span class="badge">Communication</span></div><p>Use live chat and group conversations for team communication.</p></div><div class="card mcard"><div class="top"><strong>Biometric Device Integration</strong><span class="badge">Attendance</span></div><p>Connect compatible biometric devices where applicable.</p></div><div class="card mcard"><div class="top"><strong>Role-based Authentication</strong><span class="badge">Security</span></div><p>Control application access according to assigned roles.</p></div><div class="card mcard"><div class="top"><strong>Daily Task Execution Quota</strong><span class="badge">Work</span></div><p>Manage task execution within the workspace’s daily quota.</p></div><div class="card mcard"><div class="top"><strong>24/7 Troubleshooting Support</strong><span class="badge">Support</span></div><p>Get troubleshooting support around the clock.</p></div></div></div>
   </div>
 </section>
 
@@ -1170,7 +1148,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
     <div class="head reveal">
       <span class="pill">Pricing</span>
       <h2>Plans that scale with your team</h2>
-      <p>Every plan includes all seventeen modules, role-based access and 24/7 troubleshooting support. Plans differ only by workspace size.</p>
+      <p>Plans include Onyx HRMS capabilities, role-based authentication and 24/7 troubleshooting support. Select the modules your team needs during setup; plans differ by workspace size.</p>
     </div>
     <div class="toggle reveal">
       <button type="button" data-billing="monthly" class="active">Monthly</button>
@@ -1261,23 +1239,35 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
       <div class="reveal">
         <details open>
           <summary>Do we need biometric hardware to track attendance?<span class="plus">+</span></summary>
-          <p>No. Onyx turns every employee's smartphone into a geo-fenced digital check-in terminal, with the location and time captured in real time. Biometric device integration is also available as an experimental option if you already own devices.</p>
+          <p>Onyx supports geo-fenced web attendance. Biometric device integration is available where applicable, depending on the compatible device and setup.</p>
         </details>
         <details>
           <summary>Where is our people data stored?<span class="plus">+</span></summary>
-          <p>Onyx runs inside your own Google Drive, so employee records, documents and payroll data stay in your control. Role-based permissions restrict what each person can see, and important actions remain traceable.</p>
+          <p>Onyx uses your own Google database rather than a shared Onyx cloud database. Role-based permissions restrict what each person can see, and important actions remain traceable.</p>
         </details>
         <details>
           <summary>Can we bring our existing employee records with us?<span class="plus">+</span></summary>
-          <p>Yes. Employee profiles, departments and reporting lines are brought into one connected structure during setup, so your team keeps working from the same records from day one.</p>
+          <p>Employee records can be organised in the Onyx workspace. The setup process can be discussed with the Onyx team to confirm the appropriate import and migration approach.</p>
+        </details>
+        <details>
+          <summary>Is there a free trial?<span class="plus">+</span></summary>
+          <p>Yes. Start with 60 days free before your monthly subscription begins. You can cancel anytime.</p>
+        </details>
+        <details>
+          <summary>Can we choose the modules we need?<span class="plus">+</span></summary>
+          <p>You can use your company logo and discuss additional functionality with our team. Any additions are assessed for technical feasibility and scope.</p>
         </details>
         <details>
           <summary>What is the difference between the plans?<span class="plus">+</span></summary>
-          <p>Every plan includes the same platform and all seventeen modules. Plans differ by workspace size, from 100 employees on Core up to 500 on Enterprise. Yearly billing saves 20% on any plan.</p>
+          <p>Every plan includes the same Onyx HRMS capabilities. Plans differ by workspace size, from 100 employees on Core up to 500 on Enterprise. Yearly billing saves 20% on any plan.</p>
         </details>
         <details>
           <summary>How does payroll calculate from attendance?<span class="plus">+</span></summary>
           <p>Attendance, adjustments and approved leave feed directly into payroll, so deductions and net pay calculate themselves and salary slips generate in one click for the whole workspace.</p>
+        </details>
+        <details>
+          <summary>Does task management have a daily execution quota?<span class="plus">+</span></summary>
+          <p>Yes. Task execution is subject to a daily quota. Contact the Onyx team for the applicable quota details for your workspace.</p>
         </details>
         <details>
           <summary>Can we explore the platform before committing?<span class="plus">+</span></summary>
@@ -1294,8 +1284,8 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
       <div class="cta-inner">
         <span class="pill">Get your Onyx</span>
         <h2>Put your people operations on one platform</h2>
-        <p>Try the live guest workspace with clearly labeled demo data, or talk to us about the workspace size that fits your team.</p>
-        <a href="mailto:hello@onyxhrms.com?subject=Onyx%20HRMS%20enquiry" class="btn btn-primary" style="margin-top:12px">Talk to us
+        <p>Talk to us about the workspace size and setup that fit your team. You can start with a free 60-day trial and cancel anytime.</p>
+        <a href="mailto:hello@onyxhrms.com?subject=Start%20my%2060-day%20Onyx%20trial" class="btn btn-primary" style="margin-top:12px">Start your 60-day free trial
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
         </a>
       </div>
@@ -1312,7 +1302,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
         <span class="logo">
           <img src="https://raw.githubusercontent.com/onyxoperations/onyx/refs/heads/main/logo.png" alt="Onyx HRMS" />
         </span>
-        <p>Onyx HRMS is modern HR software for businesses in Pakistan, covering employees, payroll, leave, geo-fenced attendance and recruitment in one system.</p>
+        <p>Onyx HRMS brings employee management, attendance, shifts, leave, performance, payroll, recruitment, HR documents, tasks and team communication into one connected workspace.</p>
       </div>
       <div class="foot-col">
         <h3>Platform</h3>
@@ -1330,7 +1320,7 @@ footer{border-top:1px solid var(--line);padding:70px 0 40px}
           <li><a href="#about">About Onyx</a></li>
           <li><a href="#solutions">Solutions</a></li>
           <li><a href="https://onyxhrms.com/careers">Careers</a></li>
-          <li><a href="https://onyxhrms.com/#demo">Live demo</a></li>
+          <li><a href="#pricing">See Pricing</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -1639,5 +1629,18 @@ var CAR = [
   });
 })();
 </script>
-</body>
+
+<script>
+(function () {
+  var slides = document.querySelectorAll('#about .why-slide');
+  if (!slides.length) return;
+  var current = 0;
+  window.setInterval(function () {
+    slides[current].classList.remove('is-active');
+    current = (current + 1) % slides.length;
+    slides[current].classList.add('is-active');
+  }, 3000);
+})();
+</script>
+\n</body>
 </html>
